@@ -11,7 +11,7 @@ const MODES = {
   "Android app": "Build Android apps in Kotlin with Jetpack Compose. Give file paths, full code and Android Studio steps.",
   "System design": "Plan software systems: requirements, architecture, database, API, then code part by part."
 };
-const FILES = const FILES = {
+const FILES = {
   "/": ["index.html", "text/html; charset=utf-8"],
   "/logo.png": ["logo.png", "image/png"],
   "/google6b5e537cc72fb662.html": [
